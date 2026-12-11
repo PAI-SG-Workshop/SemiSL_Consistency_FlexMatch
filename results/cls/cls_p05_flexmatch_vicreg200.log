@@ -1,4 +1,4 @@
-2026-11-10 13:08:58  start cls_p05_flexmatch_vicreg200: method flexmatch, ratio p05 (205 labeled images, 1340 labeled crops, 26716 unlabeled crops), init /home/minsoogo/SSL_Wave1b/runs/ssl_vicreg/backbone_e200.pth, steps 10000, batch 64 + 448 unlabeled, device cuda
+2026-11-10 13:08:58  start cls_p05_flexmatch_vicreg200: method flexmatch, ratio p05 (205 labeled images, 1340 labeled crops, 26716 unlabeled crops), init ~/SSL_Wave1b/runs/ssl_vicreg/backbone_e200.pth, steps 10000, batch 64 + 448 unlabeled, device cuda
 2026-11-10 13:12:51  step 1000/10000 loss 0.2008 mask 0.996 lr 0.0297 EMA test top1 0.8818 macro F1 0.8806 (3.9 min)
 2026-11-10 13:16:43  step 2000/10000 loss 0.1143 mask 0.958 lr 0.0289 EMA test top1 0.8977 macro F1 0.8958 (7.7 min)
 2026-11-10 13:20:35  step 3000/10000 loss 0.1094 mask 0.967 lr 0.0275 EMA test top1 0.9040 macro F1 0.9024 (11.6 min)
